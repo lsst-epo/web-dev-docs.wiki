@@ -1,0 +1,1 @@
+![LSST Logo](https://www.lsst.org/sites/default/files/logos/HQ_Logo_B_3000.png)
