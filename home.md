@@ -1,3 +1,5 @@
+![LSST Logo](https://www.lsst.org/sites/default/files/logos/HQ_Logo_B_3000.png)
+
 # Web Development for LSST EPO: A How To
 
 ## Introduction
