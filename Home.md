@@ -12,9 +12,9 @@ If you are rip-roaring to start building/working on something immediately, and y
 
 ## Table of Contents
 
-### [[Home|]]
+### [[Home|home]]
 
-### [[In General|Web-Development-for-LSST-EPO:-A-How-To]]
+### [[In General|inGeneral]]
 
 The Website (coming soon)
 
