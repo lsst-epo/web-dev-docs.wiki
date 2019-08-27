@@ -10,9 +10,9 @@ If you are rip-roaring to start building/working on something immediately, and y
 ***
 
 
-##Table of Contents
+## Table of Contents
 
-[[In General|general]]
+### [[In General|general]]
 
 The Website (coming soon)
 
