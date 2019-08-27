@@ -1,1 +1,1 @@
-![LSST Logo](https://www.lsst.org/sites/default/files/logos/HQ_Logo_B_3000.png)
+![LSST Funders' logos](https://cdn2.webdamdb.com/1280_U3928TTPPJs6.png?1555093829)
