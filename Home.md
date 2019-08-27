@@ -1,5 +1,7 @@
 ![LSST Logo](https://cdn2.webdamdb.com/1280_bteWlfjRc0aa.png?1496437399)
 
+# Web Development for LSST EPO: A How To
+
 ## Introduction
 So, you're developing apps/websites for [LSST's](https://www.lsst.org/) [Education and Public Outreach team (EPO)](https://www.lsst.org/about/epo). Yeay! This guide will touch on a number of subjects pertaining to developing new/existing products for EPO, as well as share some opinions and resources applicable to web development in general.  We'll explore some choices and explain why they were made, and in many cases why there might be other better choices to make down the road.  
 
