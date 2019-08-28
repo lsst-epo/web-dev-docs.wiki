@@ -70,5 +70,5 @@ Why replace npm with yarn?
 * cuter name
 * smart about cli so you tend to not have to write as many keywords to execute a command
 * mascot is a kitten
-* even after a number of v6 improvements to npm, yarn is still smarter and faster about loading dependencies and, in particular, managing nested dependencies (the dependencies of your dependencies dependencies, etc.)
+* even after a number of v6 improvements to npm, yarn is still smarter and faster about loading dependencies and, in particular, managing nested dependencies (the dependencies of your dependencies' dependencies, etc.)
 * cuter name
