@@ -4,7 +4,7 @@
 
 ### [[In General|In General]]
 * [[Starting from Scratch|Starting from Scratch]]
-* [[Project Level Dependencies|Project Level Dependencies]]
+* [[Project Dependencies|Project Dependencies]]
 
 The Website (coming soon)
 
