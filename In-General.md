@@ -18,7 +18,7 @@ This section describes some high-order web development considerations, critical 
 ## The Big Picture
 
 ## Starting from Scratch
-Currently, the EPO team using Macs exclusively all of the tools and processes described are going to be Mac specific, but almost everything is applicable to developing on a Windows or Linux machine, and alternative commands, software, etc. should be readily available (we're not discussing anything too crazy here).
+Currently, the EPO team exclusively uses Macs. Therefore all of the tools and processes described are going to be Mac specific, but almost everything is applicable to developing on a Windows or Linux machine, and alternative commands, software, etc. should be readily available (we're not discussing anything too crazy here).
 
 ### Homebrew
 [Homebrew](https://brew.sh/) is one of those where have you been all my life products. In their own words, it's "The missing package manager for macOS." If you've done much web development without Homebrew you have probably run into many moments where packages or shared dependencies collide, or you hunt all over your file system to delete one version of something just to confidently upgrade to another, or some things are in one user's directory, or some other's bin, or etc, or you're always `sudo` installing everything, and on and on.  Well, for the most part Homebrew gets you around all that by being your one source of truth for everything non-stock on your Mac. 
