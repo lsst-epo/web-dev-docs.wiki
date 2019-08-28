@@ -35,7 +35,7 @@ They have some pretty fantastic [documentation](https://docs.brew.sh/) and there
 
 **List Packages Installed with Homebrew:** `brew list`
 
-**What's wrong with Homebrew**
+**What's wrong with Homebrew:** `brew doctor`
 
 ### Git
 [Git](https://git-scm.com/) makes the world go 'round.  No really.  If you are building software (for the web or otherwise) you are going to use Git.  Even if you're not committing your work to Github, you're still going to use Git. So get used to it. It's so ubiquitous, we're not going to spend anytime here going through the basics, instead we'll callout a couple best practices we like on the EPO team.
