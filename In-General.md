@@ -43,7 +43,8 @@ They have some pretty fantastic [documentation](https://docs.brew.sh/) and there
 **Install:** `brew install git`
 
 **Git Config:** You can find the Git Config at `~/.gitconfig` and you can [configure a lot of things](https://git-scm.com/docs/git-config):
-* [Make a `git commit` message template](https://thoughtbot.com/blog/better-commit-messages-with-a-gitmessage-template).  [Checkout our template here]()
+* [Stipulate a git message template](https://thoughtbot.com/blog/better-commit-messages-with-a-gitmessage-template).  [Checkout our commit message template](Commit-Message-Template). Along with the template you'll find a description of what/how it aims to help you write stronger commit messages. You can also create pull request templates (we don't currently have a pull request template. Maybe you have a suggestion?)
+* Pick your editor of choice
 
 ### nodenv
 [nodenv](https://github.com/nodenv/nodenv) is a [Node](https://nodejs.org/en/about/) version manager.  While EPO is in a position to dictate the Node version space across all of our products, using a version manager is still a meaningful pattern because it maintains flexibility, and it provides a record of the Node version at a project level.
