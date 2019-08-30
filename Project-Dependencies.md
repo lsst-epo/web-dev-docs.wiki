@@ -3,7 +3,7 @@ All of the following project level dependencies are Node packages (modules). Thi
 ## In the IDE
 Typically these packages will be installed globally `npm install --global PACKAGE-NAME`.  
 
-This is one case where npm does a better job than yarn out of the box.  You can install packages globally using yarn but it does require some understanding of your file system and permissions, and even with that understanding the memory to remember what that understanding was. npm seems to get it right the first time every time for global installs, so probably just use that. Why not? 
+This is one case where npm does a better job than yarn out of the box.  You can install packages globally using yarn but it does require some understanding of your file system and permissions. npm seems to get it right the first time every time for global installs, so probably just use that. Why not? 
 
 See what node packages you have installed globally: `npm list -g --depth 0`
 
