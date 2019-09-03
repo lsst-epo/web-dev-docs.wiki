@@ -21,11 +21,18 @@ export default axios.create({
 
 In the `componentDidMount()` lifeycle method of a React Component:
 ```
-API.get('static-data/questions.json')
+import API from 'PATH/TO/API';
+
+...
+
+API.get('static-data/EXAMPLE-DATA.json')
   .then(res => {
     console.log(res.data)
     this.setState(prevState => {
       ...prevState,
       data: res.data
     });
+
+...
+
 ```
