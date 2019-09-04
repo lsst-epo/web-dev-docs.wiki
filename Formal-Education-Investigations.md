@@ -15,6 +15,15 @@ Currently the apps are:
 ### Data
 The investigation app consumes JSON for precursor astronomical data:
 * [[Example data format|stellar-data-format]]
-* [[Example local http request|local-http-request]] using [Axios](https://github.com/axios/axios)
+* [[Example local http request|local-axios-http-request]] using [Axios](https://github.com/axios/axios)
 
+### ES6 Javascript
+Modern JS is transcompiled to vanilla javascript using babel. Important ES6 functionality includes:
+* `import NodeModuleName from 'NodeModuleName'` [Imports](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import). The glue that points every piece of your web app and every other piece or external dependency. Also helps webpack to make good choices during its builds.
+* `class` [Classes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes). A more concise, legible, and fancier alternative to the vanilla [prototypical inheritance](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain#Using_prototypes_in_JavaScript). 
+* `=>` [The fat arrow](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions). When writing a `class` fat arrows can help in managing what `this` is.
+* `[..1, 2, 3]` [The spread operator](https://codeburst.io/javascript-es6-the-spread-syntax-f5c35525f754). Particularly helpful when [[managing React state|react-state-management]]
+* [Destructuring objects](https://wesbos.com/destructuring-objects/). Particularly useful in React when taking apart props for use in a Component function, or in the render method.
+* `@decoratorName` [Decorators](https://www.sitepoint.com/javascript-decorators-what-they-are/). A pattern popular in some React libraries.
+* `beginnging-string${variableName}end-string` [String Interpolation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals)
 
