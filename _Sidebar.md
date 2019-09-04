@@ -8,10 +8,4 @@
 
 The Website (coming soon)
 
-Formal Education Investigations
-
-The Mission
-
-The Design
-
-The Stack
+### [[Formal Education Investigations|Formal Education Investigations]]
