@@ -62,21 +62,3 @@ Example [[config|StyleLint Config]]
 ### react
 
 ### d3
-
-
-
-
-
-
-
-**Install:** `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
-
-**Update:** `brew update`
-
-**Get a Package:** `brew install PACKAGE-NAME`
-
-**Update a Package:** `brew upgrade PACKAGE-NAME`
-
-**List Packages Installed with Homebrew:** `brew list`
-
-**What's wrong with Homebrew:** `brew doctor`
