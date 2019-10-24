@@ -8,7 +8,7 @@ Currently the apps are:
 * Consuming precursor data as JSON
 * Designed in [Sketch](https://www.sketch.com/)
 * Coded in ES6 Javascript, [React](https://reactjs.org/docs/getting-started.html), SCSS, and HTML
-* Built using [Webpack 6](https://webpack.js.org/)
+* Built using [Webpack 4](https://webpack.js.org/)
 * Deployed as a static site to Github Pages (for production) and [Netlify](https://www.netlify.com/)(for staging)
 
 ## The Stack
