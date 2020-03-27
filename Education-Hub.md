@@ -178,6 +178,16 @@ Coming soon
 
 See @blnkt](https://github.com/blnkt) about setting up a remote to push to staging using git over ssh.
 
+1. Connect to staging over ssh `ssh root@0.0.0.0` (hosted on DigitalOcean; [see their docs](https://www.digitalocean.com/docs/droplets/how-to/connect-with-ssh/openssh/); you will need a private SSH key saved/whitelisted to connect to host)
+2. `cd` into project directory `cd /var/www/edhub/`
+3. Create DB backup and save to storage/backups `./craft backup` (see addiitonal [Craft 3 CLI commands](https://nystudio107.com/blog/exploring-the-craft-cms-3-console-command-line-interface-cli))
+4. Update to desired commit
+5. Restore DB from externally provided DB backup (if applicable) `rsync -avz /path/to/my/files root@0.0.0.0:/path/on/my/server`
+6. Update packages `make install`
+7. Sync Craft Project config `./craft project-config/sync`
+7. Build frontend assets `make build-fe`
+8. Check frontend and admin for any indications of failed deploy
+
 ## Built With
 [Craft 3](https://docs.craftcms.com/v3/)
 [CraftQL](https://github.com/markhuot/craftql)...and therefore [GraphQL](https://graphql.org/learn/)
