@@ -1,12 +1,12 @@
 ## Table of Contents
 
-### [[Home|home]]
+### [[Home|Home]]
 
 ### [[In General|In General]]
 * [[Starting from Scratch|Starting from Scratch]]
 * [[Project Dependencies|Project Dependencies]]
 
-The Website (coming soon)
+### [[Main Site|Main Site]]
 
 ### [[Formal Education Investigations|Formal Education Investigations]]
 
