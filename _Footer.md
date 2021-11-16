@@ -1,1 +1,1 @@
-![LSST Funders' logos](assets/Funding%20Logos%20.png)
+<img title="" src="assets/Funding%20Logos%20.png" alt="LSST Funders' logos" data-align="center" style="display: block; margin: 0 auto;">

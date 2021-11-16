@@ -1,4 +1,4 @@
-<img title="" src="assets/Colorized%20RGB%20-%20use%20over%20white-100.jpg" alt="LSST Logo" width="234" data-align="center">
+<img title="" src="assets/Colorized%20RGB%20-%20use%20over%20white-100.jpg" alt="LSST Logo" width="234" data-align="center" style="display: block; margin: 0 auto;">
 
 # Web Development for LSST EPO: A How To
 
