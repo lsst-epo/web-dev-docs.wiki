@@ -1,1 +1,1 @@
-![LSST Funders' logos](https://cdn2.webdamdb.com/1280_U3928TTPPJs6.png?1555093829)
+![LSST Funders' logos](assets/Funding%20Logos%20.png)
