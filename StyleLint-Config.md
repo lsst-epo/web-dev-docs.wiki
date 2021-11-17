@@ -72,5 +72,4 @@ A config for a project using Scss:
     "scss/selector-no-redundant-nesting-selector": true
   }
 }
-
 ```

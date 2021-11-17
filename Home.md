@@ -1,16 +1,28 @@
 <img title="" src="assets/Colorized%20RGB%20-%20use%20over%20white-100.jpg" alt="LSST Logo" width="234" data-align="center" style="display: block; margin: 0 auto;">
 
-# Web Development for LSST EPO: A How To
+# Rubin EPO Web Development: A How To
 
 ## Introduction
 
-So, you're developing apps/websites for [LSST's](https://www.lsst.org/) [Education and Public Outreach team (EPO)](https://www.lsst.org/about/epo). Yeay! This guide will touch on a number of subjects pertaining to developing new/existing products for EPO, as well as share some opinions and resources applicable to web development in general.  We'll explore some choices and explain why they were made, and in many cases why there might be other better choices to make down the road.  
+So, you're developing apps/websites for [Rubin's](https://www.lsst.org/) [Education and Public Outreach team (EPO)](https://www.lsst.org/about/epo). Yeay! This guide will touch on a number of subjects pertaining to developing new/existing products for EPO, as well as share some opinions and resources applicable to web development in general.
 
-If you are rip-roaring to start building/working on something immediately, and you are a web developer equal parts awesome, confident, and curious, feel free to jump right into any project collected in [EPO's Github](https://github.com/lsst-epo/).  Each project should be either explanatory or contain a detailed enough readme to get you going in the right direction.  Otherwise consult the Table of Contents below (or the sidebar) and enjoy learning all about web development for the EPO team.  A good place to start is [[In General|In General]]
+If you are rip-roaring to start building/working on something immediately, and you are a web developer equal parts awesome, confident, and curious, feel free to jump right into any repo in [EPO's Github Organization](https://github.com/lsst-epo/).  Each repo should contain a readme to get you going, but the readme may be making some base assumptions about what global dependencies are installed on your machine.  Checkout the links below (or navigate using the sidebar) and enjoy learning all about web development for the EPO team.  
 
 ***
 
-## Table of Contents
+## Quick Links
+
+### [[Important Cloud Services|Cloud Services]]
+
+### [[Global Dependencies|Global Dependencies]]
+
+Web development tools we use on the EPO team. The globally installed dependencies can be considered the recommended prerequisites before running any EPO project repo locally.
+
+### [[Project Dependencies|Project Dependencies]]
+
+Tools you'll come across in most EPO projects that are installed and/or configured at the project level (i.e. not global dependencies).  You will often also find these tools called out in project readme.
+
+### [[CMS Backend + React Frontend Stack | The Stack]]
 
 ### [[Home|home]]
 

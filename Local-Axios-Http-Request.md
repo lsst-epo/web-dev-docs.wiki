@@ -16,10 +16,10 @@ const getBaseUrl = function(env) {
 export default axios.create({
   baseURL: getBaseUrl(process.env.NODE_ENV),
 });
-
 ```
 
 In the `componentDidMount()` lifeycle method of a React Component:
+
 ```
 import API from 'PATH/TO/API';
 
@@ -34,5 +34,4 @@ API.get('static-data/EXAMPLE-DATA.json')
     });
 
 ...
-
 ```

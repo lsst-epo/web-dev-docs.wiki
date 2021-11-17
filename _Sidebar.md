@@ -2,9 +2,11 @@
 
 ### [[Home|Home]]
 
-### [[In General|In General]]
-* [[Starting from Scratch|Starting from Scratch]]
-* [[Project Dependencies|Project Dependencies]]
+### [[Important Cloud Services|Cloud Services]]
+
+### [[Global Dependencies|Global Dependencies]]
+
+### [[Project Dependencies|Project Dependencies]]
 
 ### [[Main Site|Main Site]]
 

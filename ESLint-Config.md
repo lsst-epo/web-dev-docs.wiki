@@ -136,7 +136,6 @@ A config for a project that also uses react and a11y linting might look more lik
     "node": true
   }
 }
-
 ```
 
 A basic ignore file for a project with tests, built assets, and webpack, might look like:
