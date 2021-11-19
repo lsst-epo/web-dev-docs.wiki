@@ -2,7 +2,7 @@
 
 A config based on the popular [Airbnb config](https://github.com/airbnb/javascript) and prettier's recommended formatting, that uses babel, might look like:
 
-```
+```json
 {
   "parser": "babel-eslint",
   "plugins": [
@@ -44,7 +44,7 @@ A config based on the popular [Airbnb config](https://github.com/airbnb/javascri
 
 A config for a project that also uses react and a11y linting might look more like: 
 
-```
+```json
 {
   "parser": "babel-eslint",
   "plugins": [

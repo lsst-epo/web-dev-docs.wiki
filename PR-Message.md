@@ -17,22 +17,13 @@ Include an indication of how detailed a review you want on a 1-10 scale.
 
 - 1 = "I barely need review on this"
 - 5 = "Please make sure there are no obvious errors and that you believe it does what it says it does"
-- 10 = "I think it works, I can explain how, but only over screenshare"
+- 10 = "I think it works, maybe, but we need to look at it together"
 
 ## Testing
 
 How did you test this change? Can the reviewer test this change for themselves?
 
 If you wrote new tests in the change it's fine to just put "New tests in PR". If you haven't added any tests but you think your change is covered by existing tests you can say "Existing tests". And if you're not sure how to test it, say that.
-
-## Checklist
-
-If any of the following are true, please check them off
-
-- [ ] This is a breaking change: changes in page data (`/src/data/pages/PAGE.json`) or scientific data (anything in `/static/`) and I will notify Product Marketing when it is in prod and user visible.
-- [ ] This change impacts several investigations (e.g. the change affects reused styles, widgets, pages, QAs, utility methods, etc.)
-- [ ] This change is isolated to a specific page or Component (i.e. it's a one-off)
-- [ ] I don't know what this change does
 
 ## Screenshots (optional)
 
@@ -42,3 +33,11 @@ If any of the following are true, please check them off
 ```
 
 ### Why'd we do this?
+
+In an effort to standardize our team's expectations and use of PRs we created a template that indicates what sort of information is most useful for a reviewer.  Broadly speaking, we're looking for a couple components in a PR message:
+
+1. What change did you make?
+
+2. How do you know the change is valid?
+
+3. How can a reviewer validate your change?

@@ -4,10 +4,25 @@ Autoprefixer is absolutely, 100%, indispensable.  It injects all of those vendor
 
 PostCSS Config lives in the root of your project and is named `.postcss.config.js`
 
-```
-const Autoprefixer = require('autoprefixer');
-
+```js
 module.exports = {
-  plugins: [Autoprefixer],
+  plugins: [
+    [
+      "postcss-preset-env",
+      {
+        autoprefixer: {
+          flexbox: "no-2009",
+          grid: "no-autoplace",
+        },
+        stage: 2,
+      },
+    ],
+    [
+      "postcss-normalize",
+      {
+        forceImport: true,
+      },
+    ],
+  ],
 };
 ```

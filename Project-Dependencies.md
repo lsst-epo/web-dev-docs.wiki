@@ -1,12 +1,34 @@
-All of the following project level dependencies are Node packages (modules). This belays the fact that all current development is frontend-focussed. There are three main categories: packages useful in your IDE, packages useful in development (not included in website/app build), packages useful in production (included in website/app build).
+All of the following project level dependencies are Node packages (modules).  There are three main categories: packages useful in your IDE, packages useful in development (not included in the build), packages useful in production (included in the build).
+
+## Quick Links
+
+- [editorconfig](#editorconfig)
+
+- [prettier](#prettier)
+
+- [eslint](#eslint)
+
+- [stylelint](#stylelint)
+
+- [webpack](#webpack)
+
+- [browserslist](#browserslist)
+
+- [babel](#babel)
+
+- [postcss](#postcss)
+
+- [autoprefixer](#autoprefixer)
+
+- [react](react)
+
+- [next.js](next.js)
+
+- [d3](d3)
 
 ## In the IDE
 
-Typically these packages will be installed globally `npm install --global PACKAGE-NAME`.  
-
-This is one case where npm does a better job than yarn out of the box.  You can install packages globally using yarn but it does require some understanding of your file system and permissions. npm seems to get it right the first time every time for global installs, so probably just use that. Why not? 
-
-See what node packages you have installed globally: `npm list -g --depth 0`
+These packages will be installed globally.  You can use `npm` or `yarn`.  
 
 Most of these tools aim to keep a codebase uniform across contributors, as well as organized and legible.  Mostly these tools enforce opinions about the format and structure of the code on the page.
 
@@ -14,19 +36,17 @@ All of the tools in this section can be configured to produce `errors` or `warni
 
 ### editorconfig
 
-[EditorConfig](https://editorconfig.org/) is a code styling tool.  Code styling impacts the basic level of formatting different code (file types) in your IDE.  For instance controlling indentation/spacing. It is not concerned with how you are using the languages corresponding to the designated file types.  This configuration will only have an effect if you add the [corresponding plugin](https://editorconfig.org/#download) to your IDE.
+[EditorConfig](https://editorconfig.org/) is a code styling tool.  Code styling impacts the basic level of formatting different code (file types) in your IDE.  For instance controlling indentation/spacing. It is not concerned with how you are using the languages corresponding to the designated file types.  This configuration will only have an effect if you add the [corresponding plugin](https://editorconfig.org/#download) to your IDE.  The config is a `.editorconfig` file in the project root of the project.
 
 Example [[config|EditorConfig Config]]
 
 ### prettier
 
-[Prettier](https://prettier.io/) is an opinionated code formatter that works with many popular languages, including js, jsx, scss, and ruby. For the most part, on our projects, we only use it for js and jsx, and its use is knit into how we use [ESLint](https://eslint.org/): ESlint manages any/all linters that interact with javascript-like files, Prettier included, and Prettier is responsible for the "structure" of those files, while other linters/configs handle how the javascript in those files is implemented.  For instance, we might use prettier to control when and where commas or line breaks are included, but we would use another linter to decide when a variable should be defined using `let` vs `const`. To cleanly achieve this integration, there are [additional configs](https://prettier.io/docs/en/integrating-with-linters.html) that disable rules that conflict with other linters (i.e. it defers to other similar rules configured in other linters). 
-
-Example [[config|Prettier Config]]
+[Prettier](https://prettier.io/) is an opinionated code formatter that works with many popular languages, including js, jsx, scss, and ruby. For the most part, on our projects, we only use it for js and jsx, and its use is knit into how we use [ESLint](https://eslint.org/): ESlint manages any/all linters that interact with javascript-like files, Prettier included, and Prettier is responsible for the "structure" of those files, while other linters/configs handle how the javascript in those files is implemented.  For instance, we might use prettier to control when and where commas or line breaks are included, but we would use another linter to decide when a variable should be defined using `let` vs `const`.  Prettier should be configured in the `.eslintrc` file but it can also be configured in its own `.prettierrc` file.
 
 ### eslint
 
-[ESLint](https://eslint.org/) is a js and jsx linter that helps you to follow ES6/Javascript best practices, adopt popular patterns and adhere to style guidelines. Being such a flexible and loosely-typed language, Javascript is especially prone to developer errors that can not be spotted until you execute the code.  Carefully linting your code can help you avoid some of the more common syntactical errors, and also ensure your code conforms to standards other developers might be familiar with (and hopefully increase legibility). One such standard we rely on is [Airbnb's styleguide](https://github.com/airbnb/javascript).
+[ESLint](https://eslint.org/) is a js and jsx linter that helps you to follow ES6/Javascript best practices, adopt popular patterns and adhere to style guidelines. Being such a flexible and loosely-typed language, Javascript is especially prone to developer errors that can not be spotted until you execute the code.  Dutifully linting your code can help you avoid some of the more common syntactical errors, and also ensure your code conforms to standards other developers might be familiar with (and hopefully increase legibility). One such standard we rely on is [Airbnb's styleguide](https://github.com/airbnb/javascript).
 
 Example [[config|ESLint Config]]
 
@@ -42,26 +62,23 @@ Example [[config|StyleLint Config]]
 
 [Webpack](https://webpack.js.org/) is a dev tool used to build and bundle assets.  In our work these assets primarily take the form of styles, Javascript, precursor data, and any typography, images, and icons served locally.  How to create a webpack config is well out of the scope of this documentation. However, it is important to note that Webpack, in essence, is just a tool for telling other tools what to do.  Therefore the configs and set up of the various plugins Webpack interacts with is crucial to a project successfully building assets in the manner you expect.  
 
-In our work we use some of those plugins mentioned in the IDE section (eslint, prettier, and stylelint), as well as those mentioned below.  Please refer to the readme in any project's repo for additional plugins or unique webpack configuration concerns.
+In our work we typically adopt frontend React Frameworks that make use of Webpack under the hood, but present their own means of configuring stuff that's like one step removed from Webpack itself.
 
 ## browserslist
 
-Like Webpack, [browserslist](https://github.com/browserslist/browserslist) is a package meant to support the work other packages do.  It provides the ability to configure what browsers and systems other packages (like postcss, autoprefixer, eslint, etc.) should target for any features, polyfills, or workarounds that might apply.  You includes these definitions in a `.browserslistrc` file in the root of your project.
+Like Webpack, [browserslist](https://github.com/browserslist/browserslist) is a package meant to support the work other packages do.  It provides the ability to configure what browsers and systems other packages (like postcss, autoprefixer, eslint, etc.) should target for any features, polyfills, or workarounds that might apply.  We recommend including these definitions in the package.json file, however a `.browserslistrc` file in the root of your project can be used.
 
-In our work we generally use the following config to target browsers that are still being supported by their development team, and whose user base is more than 0.25% of all internet browser users.
+In our work we generally use the following config to target browsers that are still actively maintained (have official support and have had a new version release in the last 2 years), and whose user base is more than 0.5% of all internet browser users. 
 
 ```
-> 0.25%
-not dead
+> 0.5%, last 2 versions, Firefox ESR, not dead
 ```
 
-Example [[config|Browserslist Config]]
-
-This is a fairly typical, and fairly generous configuration.
+This is the the default setting for `browserslist`.
 
 ### babel
 
-[Babel](https://babeljs.io/) is a javascript compiler that does all the work of transpiling our fancy javascript (be it ES6, JSX, typescript, or something even more experimental) into normal, everyday js any ol' browser (aka those browsers targeted in the `.browserslistrc` file) can run without issue.  It pulls this off using lots of special workarounds and polyfills.  Some of these are included in the babel core, some of them are provided by babel in the form of additional packages, and some of them are from third-party providers.  These packages are installed as node modules, and referred to in the babel config found in the root of the project: `.babelrc`
+[Babel](https://babeljs.io/) is a javascript compiler that does all the work of transpiling our fancy javascript (be it ES6, JSX, typescript, or something even more experimental) into normal, everyday js any ol' browser will run (aka those browsers targeted by `browserslist`).  Babel. sweet sweet Babel.  Thank you for the gift of modern javascript.  Babel pulls all this off using lots of special workarounds and polyfills.  Some of these are included in the babel core, some of them are provided by babel in the form of additional packages, and some of them are from third-party providers.  These packages are installed as node modules, and referred to in the babel config found in the `package.json` file.  You may also configure Babel using a `.babelrc` file in the root of your project.
 
 Example [[config|Babel Config]]
 
@@ -77,19 +94,13 @@ Example [[config|PostCSS Config]]
 
 ## In Production
 
-### lodash
-
-[lodash](https://lodash.com/docs) is a utility library for all of those js functions that aren't included in the core. I increasingly find this to be an indispensable library of methods.  It's super ubiquitous, it's super well documented, and super well maintained.  On top of it all, it uses modules so you can import just the methods you want.
-
-### axios
-
-[axios](https://github.com/axios/axios) is a promise based javascript client for making http requests.  It's lean, has a readable syntax, and does its job rather well.
-
-[[Local request example|Local Axios Http Request]]
-
 ### react
 
 [React](https://reactjs.org/) is a js framework to lend an MVC type approach to frontend development.  Really this is a whole thing, and even a superficial deep-dive is well outside the scope of this documentation.
+
+### next.js
+
+[Next.js](https://nextjs.org/) is a react framework which excels at building static sites, or sites who deliver a mixture of static and dynamic content/pages.  It has a host of convenience methods and classes and optimizations and opinions on project structure, and it's been working pretty well for us.  We started development in this vein using a similar react framework called [Gatsby](https://www.gatsbyjs.com/).  For real reasons, and chance circumstances, we elected to shift from Gatsby to next.js.  And the best we can say about it is, "We haven't looked back since."  You can find more info about our use of next.js on the frontend, and our stack in general, in the [[CMS Backend + React Frontend Stack section|The Stack]].
 
 ### d3
 
