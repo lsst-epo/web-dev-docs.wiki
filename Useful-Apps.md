@@ -1,24 +1,24 @@
 ## Quick Links
 
-- [Docker](docker)
+- [Docker](#docker)
 
-- [Adobe CC](adobe-cc)
+- [Adobe CC](#adobe-cc)
 
-- [PixelSnap](pixelsnap)
+- [PixelSnap](#pixelsnap)
 
-- [Color Picker](color-picker)
+- [Color Picker](#color-picker)
 
-- [Xcode](xcode)
+- [Xcode](#xcode)
 
-- [Genymotion](genymotion)
+- [Genymotion](#genymotion)
 
-- [1Password](1password)
+- [1Password](#1password)
 
-- [Chronos](chronos)
+- [Chronos](#chronos)
 
-- [Bluejeans](bluejeans)
+- [Bluejeans](#bluejeans)
 
-- [Zoom](zoom)
+- [Zoom](#zoom)
 
 ### Docker
 

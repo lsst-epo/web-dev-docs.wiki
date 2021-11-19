@@ -2,17 +2,17 @@ Currently, the EPO team exclusively uses Macs. Therefore all of the tools and pr
 
 ## Quick Links
 
-- [Zsh](zsh)
+- [Zsh](#zsh)
 
-- [Oh My Zsh](oh-my-zsh)
+- [Oh My Zsh](#oh-my-zsh)
 
-- [Homebrew](homebrew)
+- [Homebrew](#homebrew)
 
-- [Git](git)
+- [Git](#git)
 
-- [nodenv](nodenv)
+- [nodenv](#nodenv)
 
-- [yarn](yarn)
+- [yarn](#yarn)
 
 # 
 

@@ -14,6 +14,8 @@ If you are rip-roaring to start building/working on something immediately, and y
 
 ### [[Important Cloud Services|Cloud Services]]
 
+### [[Useful Apps|Useful Apps]]
+
 ### [[Global Dependencies|Global Dependencies]]
 
 Web development tools we use on the EPO team. The globally installed dependencies can be considered the recommended prerequisites before running any EPO project repo locally.
