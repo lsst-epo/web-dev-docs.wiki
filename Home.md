@@ -14,6 +14,8 @@ If you are rip-roaring to start building/working on something immediately, and y
 
 ### [[Important Cloud Services|Cloud Services]]
 
+External services we rely on for most projects.
+
 ### [[Useful Apps|Useful Apps]]
 
 Apps we use everyday for everyday development things.
@@ -26,18 +28,8 @@ Web development tools we use on the EPO team. The globally installed dependencie
 
 Tools you'll come across in most EPO projects that are installed and/or configured at the project level (i.e. not global dependencies).  You will often also find these tools called out in project readme.
 
+### [[Github|Github]]
+
+A couple of global Github settings and conventions.
+
 ### [[CMS Backend + React Frontend Stack | The Stack]]
-
-### [[Home|home]]
-
-### [[In General|In General]]
-
-The Website (coming soon)
-
-Formal Education Investigations
-
-The Mission
-
-The Design
-
-The Stack
