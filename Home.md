@@ -33,3 +33,13 @@ Tools you'll come across in most EPO projects that are installed and/or configur
 A couple of global Github settings and conventions.
 
 ### [[CMS Backend + React Frontend Stack | The Stack]]
+
+Our platonic Stack: Headless Craft 3 CMS + Next.js
+
+### [[Investigations | Formal Education Investigation]]
+
+How is this repo structured, what's goin on here, and what are any unique dependencies.
+
+### [[Skyviewer | Skyviewer]]
+
+How is this repo structured, what's goin on here, and what are any unique dependencies.
