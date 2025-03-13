@@ -85,46 +85,35 @@ They have some pretty fantastic [documentation](https://docs.brew.sh/), so we'll
 
 You can find the Git Config at `~/.gitconfig` and you can [configure a lot of things](https://git-scm.com/docs/git-config)
 
-* [Configure a git message template](https://thoughtbot.com/blog/better-commit-messages-with-a-gitmessage-template).  This is our [commit message template](Commit-Message-Template).  Along with the template you'll find a description of how we think it aides in writing stronger commit messages. 
 * Pick your editor of choice (used for messages, rebases, etc.). If your editor is already aliased: `git config --global core.editor "EDITOR-ALIAS"`.  Otherwise enter the absolute path to the editor: `git config --global core.editor "PATH/TO/EDITOR"`
 
-**How to Branch:** We juggle 3 important branches:  `prod`, `main`, and `develop`.  These branches align with the 3 development environments with Continuous Deployment:
+**How to Branch:** Our repositories have two important branches: `main`, and `develop`.  These branches align with the 3 development environments with Continuous Deployment:
 
-- `prod` deploys to **Production**
+- Releases cut from `main` deploy to **Production**
 
 - `main` deploys to **Integration**
 
 - `develop` deploys to **Development**.  
 
-In older projects `main` is still `master`. 
-
 Because the **Production** and **Integration** environments are potentially "live" to the public or stakeholders you are restricted from pushing work directly to `prod` and `main`; work must be merged from a PR (more on this in [Deployment Workflows](Deployment-Workflows)).
 
-For feature branches include the JIRA ticket key (like `EPO-1111`) in your branch name to associate your pull request with that JIRA ticket. If you know multiple people are going to be committing work to a single JIRA ticket, but on separate branches, differentiate your branch from theirs (like `YOUR-NAME/EPO-1111`)
+There is no set convention for branch naming, but referencing the GitHub issue and using your initials is one convention.
+
+Ex. a branch created by Jane Smith to resolve issue 111 would be `js-111`
 
 **How to Commit:** `git commit` 
 
-Keep it short, sweet, and to the point. [Learn more about message format, and JIRA & Github integrations]((Commit-Message-Template)).  This is our [commit message template](Commit-Message-Template) (see above for guidance on implementation).  Each commit should deliver a **feature**, **chore**, or **bug fix** and a reference to the type of commit should be included at the start of the commit log line as `[F]`, `[C]`, or `[B]` respectively.  E.g. `[F] Brand new cool thing`, `[C] Trivial maintenance task`, `[B] Broken thing works better now`.
+Keep it short, sweet, and to the point. We use [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) as our team standard, repositories are configured to only accept commit messages that follow the convention
 
-* Many commits may refer to the same JIRA ticket; no commit should refer to more than one JIRA ticket.  To associate commit to a Jira ticket include a reference to the Jira ticket key in the commit message.  We typically include this reference as a new line at the end of the commit like:
-  
-  ```
-  [F] Brand new cool thing
-  
-  Summary of the coolness
-  
-  [EPO-1111]
-  ```
+* It's the end of the day and you're not ready to push a full on commit? Commit and push your work to a branch for safe keeping anyway, but use a placeholder message `git commit -m "[WIP]"`. Later, when you finish your work, amend your work and change the message `git commit --amend`. Observing this practice ensures that even if your computer explodes during the night, at least the next morning you won't have to readdress that pesky problem from the day before.  RIP your exploded computer.
 
-* It's the end of the day and you're not ready to push a full on commit? Commit and push your work to a branch for safe keeping anyway, but use a placeholder message `git commit -m "[WIP]"`. Later, when you finish your work, amend your work and change the message `git commit --amend`.  Note: because you already have a message you won't see your commit message template when you amend. Observing this practice ensures that even if your computer explodes during the night, at least the next morning you won't have to readdress that pesky problem from the day before.  RIP your exploded computer.
-
-**How to Pull Requests:** You can [submit and merge pull requests from the command line](https://git-scm.com/docs/git-request-pull), but we generally work in Github to create and approve. You can also use pull request templates. This is our [Pull Request Template](PR-Message).  Include the JIRA ticket key (like `EPO-1111`) in your branch name to associate your pull request with that JIRA ticket.
+**How to Pull Requests:** You can [submit and merge pull requests from the command line](https://git-scm.com/docs/git-request-pull), but we generally work in Github to create and approve. You can also use pull request templates. This is our [Pull Request Template](PR-Message). 
 
 **How to Rebase:** `git rebase <branch>` 
 
 Rebasing is such an awesome thing.
 
-* `git merge` is for squares.  It creates kinda superfluous merge messages in the log and tends to lead to more merge conflicts, and conflicts between collaborators' branches.  To avoid all this, always rebase your work on top of `develop` before submitting or merging a pull request: while on your working branch `git rebase origin/develop`
+* `git merge` is for squares, rebasing produces a [clean Git history](https://simondosda.github.io/posts/2022-01-03-git-rebase-workflow.html). It creates kinda superfluous merge messages in the log and tends to lead to more merge conflicts, and conflicts between collaborators' branches.  To avoid all this, always rebase your work on top of `develop` before submitting or merging a pull request: while on your working branch `git rebase origin/develop`
 * If your project has multiple contributors, rebase your work onto`develop` after every commit to avoid any merge conflicts down the line.
 * Do a set of commits in your pull request feel too granular? Do they all add up to a single feature, chore, or bug fix?  Do the commit messages in your pull request feel all wrong?  Start an [interactive rebase](https://thoughtbot.com/blog/git-interactive-rebase-squash-amend-rewriting-history): `git rebase -i HEAD~<NUMBER-OF-COMMITS-BACK>`.  Once in an interactive rebase you can combine, rewrite, or even skip commits.
 
@@ -175,7 +164,7 @@ If you installed an `Intel` version of node, it is recommended that you run all 
 
 ### Docker
 
-Several of our projects are run with Docker locally and in production.  Docker configuration and scripting is fairly complicated, but [installing the docker client and running containers is fairly straight-forward](https://docs.docker.com/get-docker/).
+Several of our projects are run with Docker locally and in production.  Docker configuration and scripting is fairly complicated, but [installing the docker client and running containers is fairly straight-forward](https://docs.docker.com/get-started/get-docker/).
 
 ### Adobe Creative Cloud
 
@@ -188,5 +177,3 @@ Our team's Designer delivers web designs exclusively in Adobe file formats, prin
 ### 1Password
 
 [1Password](https://support.1password.com/getting-started-mac/) is our team's preferred Password Manager.  It is a repository for all of the credentials you use across the internet, or in local software.  It natively, and via browser extensions, supports autofilling form fields.  It is also a 2-factor Authorizer, which means you can use it whenever an online service requires an app-based (as oppose to SMS-based) 2-factor authentication.
-
-### Chronos
