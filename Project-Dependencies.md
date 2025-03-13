@@ -2,15 +2,11 @@ All of the following project level dependencies are Node packages (modules).  Th
 
 ## Quick Links
 
-- [editorconfig](#editorconfig)
-
 - [prettier](#prettier)
 
 - [eslint](#eslint)
 
 - [stylelint](#stylelint)
-
-- [webpack](#webpack)
 
 - [browserslist](#browserslist)
 
@@ -20,9 +16,9 @@ All of the following project level dependencies are Node packages (modules).  Th
 
 - [autoprefixer](#autoprefixer)
 
-- [react](react)
+- [React](react)
 
-- [next.js](next.js)
+- [Next.js](next.js)
 
 - [d3](d3)
 
@@ -33,12 +29,6 @@ These packages will be installed globally.  You can use `npm` or `yarn`.
 Most of these tools aim to keep a codebase uniform across contributors, as well as organized and legible.  Mostly these tools enforce opinions about the format and structure of the code on the page.
 
 All of the tools in this section can be configured to produce `errors` or `warnings`, and in turn halt builds or commits, or just print infractions and suggestions in the terminal. They can be configured to fix problems automatically. You can also use them in conjunction with IDE plugins in order to view and fix rule infractions in-place. Rules and tools can be disabled inline, or for an entire file.
-
-### editorconfig
-
-[EditorConfig](https://editorconfig.org/) is a code styling tool.  Code styling impacts the basic level of formatting different code (file types) in your IDE.  For instance controlling indentation/spacing. It is not concerned with how you are using the languages corresponding to the designated file types.  This configuration will only have an effect if you add the [corresponding plugin](https://editorconfig.org/#download) to your IDE.  The config is a `.editorconfig` file in the project root of the project.
-
-Example [[config|EditorConfig Config]]
 
 ### prettier
 
@@ -94,13 +84,17 @@ Example [[config|PostCSS Config]]
 
 ## In Production
 
-### react
+### React
 
-[React](https://reactjs.org/) is a js framework to lend an MVC type approach to frontend development.  Really this is a whole thing, and even a superficial deep-dive is well outside the scope of this documentation.
+[React](https://react.dev/) is a js framework to lend an MVC type approach to frontend development.  Really this is a whole thing, and even a superficial deep-dive is well outside the scope of this documentation.
 
-### next.js
+### Next.js
 
-[Next.js](https://nextjs.org/) is a react framework which excels at building static sites, or sites who deliver a mixture of static and dynamic content/pages.  It has a host of convenience methods and classes and optimizations and opinions on project structure, and it's been working pretty well for us.  We started development in this vein using a similar react framework called [Gatsby](https://www.gatsbyjs.com/).  For real reasons, and chance circumstances, we elected to shift from Gatsby to next.js.  And the best we can say about it is, "We haven't looked back since."  You can find more info about our use of next.js on the frontend, and our stack in general, in the [[CMS Backend + React Frontend Stack section|The Stack]].
+[Next.js](https://nextjs.org/) is a react framework which excels at building static sites, or sites who deliver a mixture of static and dynamic content/pages.  
+
+It has a host of convenience methods and classes and optimizations and opinions on project structure, and it's been working pretty well for us.  
+
+We started development in this vein using a similar React framework called [Gatsby](https://www.gatsbyjs.com/).  For real reasons, and chance circumstances, we elected to shift from Gatsby to Next.js.  And the best we can say about it is, "We haven't looked back since."  You can find more info about our use of Next.js on the frontend, and our stack in general, in the [[CMS Backend + React Frontend Stack section|The Stack]].
 
 ### d3
 
