@@ -34,7 +34,7 @@ A couple of global Github settings and conventions.
 
 ### [[CMS Backend + React Frontend Stack | The Stack]]
 
-Our platonic Stack: Headless Craft 3 CMS + Next.js
+Our platonic Stack: Headless Craft 4 CMS + Next.js
 
 ### [[Main Site | Main Site]]
 
