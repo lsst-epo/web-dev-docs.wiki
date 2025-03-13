@@ -14,10 +14,6 @@
 
 - [1Password](#1password)
 
-- [Chronos](#chronos)
-
-- [Bluejeans](#bluejeans)
-
 - [Zoom](#zoom)
 
 ### Docker
@@ -48,14 +44,10 @@ If you installed Homebrew you likely already have access to the Xcode Command Li
 
 [1Password](https://support.1password.com/getting-started-mac/) is our team's preferred Password Manager. It is a repository for all of the credentials you use across the internet, or in local software. It natively, and via browser extensions, supports autofilling form fields. It is also a 2-factor Authorizer, which means you can use it whenever an online service requires an app-based (as oppose to SMS-based) 2-factor authentication.
 
-### Chronos
-
-We use Jira as our main project management, ticketing, and time tracking tool.  [Chronos](https://chronos.web-pal.com/) is a free app that allows you to manage, edit, and log time in Jira tickets via a desktop app.  Additionally, it features realtime time tracking for wok logs so that you can track the time you are taking to do something, rather than estimate time spent in advance or after the fact.
-
-### BlueJeans
-
-[BlueJeans](https://www.bluejeans.com/) is the official audio/video conferencing tool for the Rubin Project.  Whereas...
-
 ### Zoom
 
-[Zoom](https://zoom.us/) is the official audio/video conferencing tool for NOIRLab.  So you'll def need both.
+[Zoom](https://zoom.us/) is the official audio/video conferencing tool for NOIRLab.
+
+#### Legacy
+
+During construction, EPO used a video conferencing platform called BlueJeans
