@@ -1,12 +1,12 @@
-For content driven projects we use [Craft 3 as a headless CMS](https://craftcms.com/docs/3.x/#tech-specs) on the backend and [next.js](https://nextjs.org/docs/getting-started) on the frontend.
+For content driven projects we use [Craft 4 as a headless CMS](https://craftcms.com/docs/4.x/) on the backend and [Next.js](https://nextjs.org/docs/getting-started) on the frontend.
 
 
 
-## Craft 3
+## Craft 4
 
 ### Why Craft?
 
-Craft is a real Swiss Army Knife of CMSs.  Written in PHP, on top of the popular Yii Framework, it is highly flexible, extremely developer and content creator friendly, has a rich [marketplace of plugins](https://plugins.craftcms.com), and a [vibrant dev community](https://craftcms.com/community).  While it is not an open source project, they certainly adopt a similar ethos in their releases, their communication to users, and their dependency on a sprawling international dev community.  And it's pretty darn cheap.  The CMS dashboard is totally responsive, very mobile-friendly, and very intuitive for admins and content creators.  It has a clean-slate approach to content modeling and [front-end development](https://craftcms.com/docs/3.x/dev/) that doesn’t make any assumptions about your content or how it should be consumed.  It has a robust framework for [module and plugin development](https://craftcms.com/docs/3.x/extend/).  It has a thoughtful approach to [localization/multi-site management](https://craftcms.com/docs/3.x/sites.html).
+Craft is a real Swiss Army Knife of CMSs.  Written in PHP, on top of the popular Yii Framework, it is highly flexible, extremely developer and content creator friendly, has a rich [marketplace of plugins](https://plugins.craftcms.com), and a [vibrant dev community](https://craftcms.com/community).  While it is not an open source project, they certainly adopt a similar ethos in their releases, their communication to users, and their dependency on a sprawling international dev community.  And it's pretty darn cheap.  The CMS dashboard is totally responsive, very mobile-friendly, and very intuitive for admins and content creators.  It has a clean-slate approach to content modeling and [front-end development](https://craftcms.com/docs/4.x/dev/) that doesn’t make any assumptions about your content or how it should be consumed.  It has a robust framework for [module and plugin development](https://craftcms.com/docs/4.x/extend/).  It has a thoughtful approach to [localization/multi-site management](https://craftcms.com/docs/4.x/sites.html).
 
 Additionally, Craft has an option to run as a headless CMS.  When this option is enabled  queries to the CMS are handled over GraphQL.  Using Craft as a headless CMS allows for a very generous separation of concerns between the backend and the frontend, and therefore much more flexibility in terms of what technologies or strategies we leverage on the backend vs the frontend.
 
@@ -28,9 +28,9 @@ For less-pagey content a Content Block approach usually isn't appropriate, but t
 
 
 
-## next.js
+## Next.js
 
-React is a fairly freewheeling javascript framework.  [next.js](https://nextjs.org/docs) provides enough structure/framework to keep your repo/project well organized and also dead simple configurations for your builds.  It is a framework optimized for SSR and/or Static content, and/or Dynamic content.  This versatility means it's never a stretch to use next.js in a project.  Because it's never one way or the other, but as many ways as you'd like, different aspects of a project can be optimized for different use cases.
+React is a fairly freewheeling javascript framework.  [next.js](https://nextjs.org/docs) provides enough structure/framework to keep your repo/project well organized and also dead simple configurations for your builds.  It is a framework optimized for SSR and/or Static content, and/or Dynamic content.  This versatility means it's never a stretch to use Next.js in a project.  Because it's never one way or the other, but as many ways as you'd like, different aspects of a project can be optimized for different use cases.
 
 ## graphQL
 
