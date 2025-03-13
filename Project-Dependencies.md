@@ -16,11 +16,11 @@ All of the following project level dependencies are Node packages (modules).  Th
 
 - [autoprefixer](#autoprefixer)
 
-- [React](react)
+- [React](#React)
 
-- [Next.js](next.js)
+- [Next.js](#Next.js)
 
-- [d3](d3)
+- [d3](#d3)
 
 ## In the IDE
 
