@@ -36,6 +36,10 @@ A couple of global Github settings and conventions.
 
 Our platonic Stack: Headless Craft 3 CMS + Next.js
 
+### [[Main Site | Main Site]]
+
+How is this repo structured, what's goin on here, and what are any unique dependencies.
+
 ### [[Investigations | Formal Education Investigation]]
 
 How is this repo structured, what's goin on here, and what are any unique dependencies.
