@@ -44,6 +44,10 @@ How is this repo structured, what's goin on here, and what are any unique depend
 
 How is this repo structured, what's goin on here, and what are any unique dependencies.
 
+#### [[Legacy Investigations | Legacy Formal Education Investigations]]
+
+Statically generated Investigations hosted on Netlify
+
 ### [[Skyviewer | Skyviewer]]
 
 How is this repo structured, what's goin on here, and what are any unique dependencies.
