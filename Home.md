@@ -12,6 +12,10 @@ If you are rip-roaring to start building/working on something immediately, and y
 
 ## Quick Links
 
+### [[AI-Use Code of Conduct|AI-Use Code of Conduct]]
+
+The EPO developer group code of conduct.
+
 ### [[Important Cloud Services|Cloud Services]]
 
 External services we rely on for most projects.
