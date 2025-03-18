@@ -24,6 +24,7 @@ That being said, the EPO developer group recognizes that there are use cases whe
 * Asking for starting points for assessing a bug for third-party software/dependencies
 * Asking for clarification on a programming language or dependency package
 * Writing boilerplate tests - as long as you verify that the provided tests are useful and effective
+* Asking for advice on how to get out of a Git rebase or merge bind (take notes so it doesn't happen again, or at least for _awhile_)
 * ...
 
 **Here are some examples of _unacceptable_ use of AI/LLM-assisted software development:**
