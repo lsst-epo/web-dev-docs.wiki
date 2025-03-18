@@ -2,4 +2,33 @@
 
 `To-do: Flesh this out`
 
-We are at unprecedented moment in software development where it is possible to generate small snippets of code in a variety of programming languages, and at times entire files of either code scripts or software configurations, using LLMs like ChatGPT. Often times the solutions presented by LLMs are error-prone, inconsistent, and/or non-functional. Furthermore, reliance on an LLM for writing code for EPO's web products and services exposes EPO to the risk having no subject matter experts for the code being delivered to production. The creation of subject matter experts is a process that occurs naturally when a software developer spends time designing, iterating on, and deploying code to production and takes ownership over it for bug reports, production issues, and outages. The reliance on LLM-generated code also increases technical debt - that is, code that is not easily extendable or modifiable and lacking the appropriate amount of software design principles rigor in its design - as bespoke pieces of code are lumped together. Fails often occur at the juncture where software component meets software component or infrastructure in non-LLM-assisted coding, and but even more so with LLM-generated code. That being said, the EPO developer group recognizes that there are use cases where an LLM-assisted discovery research or debugging can prove fruitful. This page is a treatise on how the EPO developer group agrees to use or not use LLMs depending on the use case.
+## Why Have an AI-Use Code of Conduct?
+
+[This article summarizes it nicely (warning: adult language)](https://www.kushcreates.com/blogs/why-vibe-coding-makes-me-want-to-throw-up)
+
+We are at unprecedented moment in software development where it is possible to generate small snippets of code in a variety of programming languages, and at times entire files of either code scripts or software configurations, using LLMs like ChatGPT. Often times the solutions presented by LLMs are error-prone, inconsistent, and/or non-functional.
+
+Furthermore, reliance on an LLM for writing code for EPO's web products and services exposes EPO to the risk having no subject matter experts for the code being delivered to production. The creation of subject matter experts is a process that occurs naturally when a software developer spends time designing, iterating on, and deploying code to production. This process enables the developer to take ownership over the codebase for bug reports, production issues, and outages.
+
+The reliance on LLM-generated code also increases technical debt - that is, code that is not easily extendable or modifiable and lacking the appropriate amount of software development principles rigor in its design - as bespoke pieces of code are lumped together.
+
+In general, failures often occur at the juncture where software component meets software component or infrastructure, and even more so with LLM-generated code.
+
+## Acceptable Use Cases for AI in EPO Software Development
+
+That being said, the EPO developer group recognizes that there are use cases where an LLM-assisted discovery research or debugging can prove fruitful. This page is a treatise on how the EPO developer group agrees to use or not use LLMs depending on the use case.
+
+**Here are some examples of acceptable use of AI/LLM-assisted software development:**
+* Determining if something is technically possible
+* Expediting discovery and research into compatibility, feasibility, and assessing if a dependency will have long-term support
+* Asking for starting points for assessing a bug for third-party software/dependencies
+* Asking for clarification on a programming language or dependency package
+* Writing boilerplate tests - as long as you verify that the provided tests are useful and effective
+* ...
+
+**Here are some examples of _unacceptable_ use of AI/LLM-assisted software development:**
+* Asking an AI/LLM to review code for you as part of a PR
+* Asking an AI/LLM to fix a bug or provide a bug fix for in-house code
+* Submitting any code for review that has been generated via AI/LLM, except for boilerplate code
+  * For the purposes of this CoC, boilerplate can be defined as: function, class, and method signatures, stubbed comments, null or default return statements
+* ...
