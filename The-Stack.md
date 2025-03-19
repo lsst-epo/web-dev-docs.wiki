@@ -32,6 +32,58 @@ For less-pagey content a Content Block approach usually isn't appropriate, but t
 
 React is a fairly freewheeling javascript framework.  [next.js](https://nextjs.org/docs) provides enough structure/framework to keep your repo/project well organized and also dead simple configurations for your builds.  It is a framework optimized for SSR and/or Static content, and/or Dynamic content.  This versatility means it's never a stretch to use Next.js in a project.  Because it's never one way or the other, but as many ways as you'd like, different aspects of a project can be optimized for different use cases.
 
+### Revalidation
+
+To update content after changes in Craft, each Next.js instance has an endpoint called /api/revalidate that accepts a URI from Craft which is then revalidated using [revalidatePath](https://nextjs.org/docs/app/api-reference/functions/revalidatePath)
+
 ## graphQL
 
 [graphQL](https://graphql.org/) is a query language that thrusts more than the usual amount of ""API data-fetching" onus to the frontend.  It's not the most flexible way to compose queries, and that's sorta the point.  Each query is sorta a little schema validating what you want, against what you get, against what is available.
+
+### Querying
+
+[urql](https://github.com/urql-graphql/urql) is the preferred GraphQL client and is used across rubin-obs-client, investigations-client, and skyviewer-client.
+
+#### Typed Responses
+
+To generate typings for GraphQL queries, we use [GraphQL Codegen](https://the-guild.dev/graphql/codegen). Each query needs to have it’s types regenerated after a change to either the query or the Craft schema.
+
+#### Prior Practices
+
+[graphql-request](https://github.com/graffle-js/graffle) is a minimal client that was used by rubin-obs-client and skyviewer-client. It is still used by client-side queries on rubin-obs-client. Replace where possible.
+
+## CSS Modules
+
+[CSS Modules ](https://github.com/css-modules/css-modules)are the preferred styling method for all projects. Why?
+
+* Next.js supports CSS modules out of the box
+* Tree shakeable, Next bundles only CSS used by components
+* Can integrate SASS and PostCSS
+* Compiled at build-time, adding no client overhead and can be used in React Server Components
+* Locally scoped to avoid styling conflicts
+* Has a very similar API to styled-components
+* Use [PostCSS](https://postcss.org/) where necessary to extend functionality of CSS. Less brittle than SASS and many PostCSS features can be progressively removed as CSS standard adds features.
+
+### Legacy practice
+
+#### [styled-components](https://styled-components.com/) 
+
+used on rubin-obs-client, investigations-client, and epo-react-lib. Powerful styling utility that interfaces easily with React props, avoids className chaining. Why was it dropped?
+
+* Requirement of React Context that limits server component usage
+* Increases client bundle size
+* Runtime class generation delays paints
+* Can cause hydration errors
+* Replace where possible in rubin-obs-client and investigations-client
+
+Still favored by epo-react-lib for it’s “run anywhere” abilities.
+
+#### SASS 
+
+used in skyviewer-client, static investigations. All projects have some amount of global SASS baseline. Why was it dropped?
+
+* Brittle builds, breaks easily if paths change
+* Style conflicts
+* Needs BEM-style naming to avoid collisions
+* Larger bundle size, no tree shaking
+* Replace where possible in skyviewer-client
