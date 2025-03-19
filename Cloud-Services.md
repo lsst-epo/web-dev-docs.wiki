@@ -10,21 +10,21 @@
 
 - has docker containers to be used on build/deploy
 
-### Netlify
-
-[Netlify](https://www.netlify.com/) is a static site hosting platform with next.js and gatsby projects in mind.  It offers a bunch of wonderful tools for managing and deploying projects, as well as config files to assert even greater control over builds and such.  It has a very generous free tier and, before we set up GCP for similar types of development, it was absolutely indispensable.  This is close to a legacy service as we now have the capability to host these kinds of client apps in GCP app engine.  However, this is still where all of the current iterations of the Formal Education Investigations live and most of them will likely stay here throughout the rest of the pilot testing cycles of FY21 - FY23 and beyond.  Starting in FY22 we may begin the process of porting Investigations from the Gatsby to next.js.  As this work unfolds we will tackle hosting on GCP in tandem.
-
 ### Canto
 
 [Canto](https://www.canto.com/) is a Digital Assets Management system (DAM) that our team uses to house an archive of all of the assets (photos, videos, 3D renderings, etc.) the Rubin project produces, and also as a distribution source for all of the media assets we include in our web products.  It has miriad tools for managing, editing, transforming, and sharing assets in the browser.  It features a number of [integrations](https://www.canto.com/integrations/) as well as [a robust API](https://api.canto.com/) and all of the assets are served over a cdn.
 
 ### User Analytics
 
-TBD
+[Plausible](https://plausible.io/) is a privacy-friendly analytics service used in our Main Site and Formal Education Investigations. 
 
 ## Legacy
 
 These are services we still rely upon but are in the process of shifting away from, or in the process of deprecating those web products that rely upon them.
+
+### Netlify
+
+[Netlify](https://www.netlify.com/) is a static site hosting platform with next.js and gatsby projects in mind.  It offers a bunch of wonderful tools for managing and deploying projects, as well as config files to assert even greater control over builds and such.  It has a very generous free tier and, before we set up GCP for similar types of development, it was absolutely indispensable.  This is still where all of iterations of the Formal Education Investigations that predate FY22 live, until they are ported to the content management system driven Investigations site.
 
 ### DigitalOcean
 
