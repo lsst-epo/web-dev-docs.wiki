@@ -3,8 +3,6 @@
 You may copy and paste the following into a file, and then [implement that file in your repo to see the template propagate to Github PRs](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/creating-a-pull-request-template-for-your-repository)
 
 ```markdown
-JIRA: https://jira.lsstcorp.org/browse/<ID>
-
 ## What this change does
 
 A few sentences describing the outcome of the change (“fixes a thing”; "adds the stuff") and how you tackled it (“added a prop to prevent lazyloading in the presence of barbara walters”). How successful is the change? And how are you measuring that success?
