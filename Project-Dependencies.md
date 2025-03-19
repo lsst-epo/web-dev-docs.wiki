@@ -8,6 +8,8 @@ All of the following project level dependencies are Node packages (modules).  Th
 
 - [stylelint](#stylelint)
 
+- [commitlint](#commitlint)
+
 - [browserslist](#browserslist)
 
 - [babel](#babel)
@@ -41,6 +43,10 @@ All of the tools in this section can be configured to produce `errors` or `warni
 ### stylelint
 
 [StyleLint](https://stylelint.io) is for styles (CSS, SCSS, Sass, or Less) what ESLint is for Javascript.  With it you can enforce rules about general formatting, what properties are allowed, and catch syntactical errors.  For instance we use stylelint to enforce rules about the order properties should be in, how many levels of nesting are allowed, and what formats for colors are allowed (hex vs rgb vs color name).
+
+### commitlint
+
+[commitlint](https://commitlint.js.org/) lints commit messages. It is enabled on all client projects using [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) as it's syntax. Using conventional commit syntax makes commit messages readable to humans and machines. It can be used in automated workflows to generate changelogs and it builds on top of [Semantic Versioning](https://semver.org/) so every commit can be clearly tied to a patch, minor, or major version change.
 
 ## In Development
 
