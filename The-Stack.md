@@ -48,7 +48,7 @@ To update content after changes in Craft, each Next.js instance has an endpoint 
 
 To generate typings for GraphQL queries, we use [GraphQL Codegen](https://the-guild.dev/graphql/codegen). Each query needs to have it’s types regenerated after a change to either the query or the Craft schema.
 
-#### Prior Practices
+#### Legacy
 
 [graphql-request](https://github.com/graffle-js/graffle) is a minimal client that was used by rubin-obs-client and skyviewer-client. It is still used by client-side queries on rubin-obs-client. Replace where possible.
 
@@ -64,7 +64,7 @@ To generate typings for GraphQL queries, we use [GraphQL Codegen](https://the-gu
 * Has a very similar API to styled-components
 * Use [PostCSS](https://postcss.org/) where necessary to extend functionality of CSS. Less brittle than SASS and many PostCSS features can be progressively removed as CSS standard adds features.
 
-### Legacy practice
+### Legacy
 
 #### [styled-components](https://styled-components.com/) 
 
