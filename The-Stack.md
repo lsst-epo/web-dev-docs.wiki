@@ -87,3 +87,13 @@ used in skyviewer-client, static investigations. All projects have some amount o
 * Needs BEM-style naming to avoid collisions
 * Larger bundle size, no tree shaking
 * Replace where possible in skyviewer-client
+
+## Packages we like
+
+[headlessui](https://headlessui.com/) - suite of components with no styling applied but all the other niceties of functionality and accessibility. Handles a lot of the more finicky web components without having to fight built-in styles. If you're about to make something complex, check if it already exists here.
+
+[every-layout.dev](https://every-layout.dev/) - very helpful toolset of layout primitives. Slowly working on adding these into the library, these layouts can be composed into almost anything and can save a ton of time doing little tweak-y layouts. Ask for the link to the guide we purchased.
+
+[Inclusive Components](https://inclusive-components.design/) - similar to the above but with a focus on accessibility, the bit about cards is one of the most useful pieces in the entire set. Ask for the link to the guide.
+
+[utopia.fyi](https://utopia.fyi/) - fluid font and spacing tokens 
