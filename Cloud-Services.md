@@ -2,17 +2,21 @@
 
 ### Google Cloud Platform
 
-[Google Cloud Platform](https://cloud.google.com/) (GCP) is Google's one-stop-shop-clearing-house-AWS-look-alike-do-it-all service.  And it is just that.  We use GCP to host our web products, and all of the homegrown services, infrastructure, and databases that make those web products go.  Every project in GCP:
+Rubin Observatory at large, and EPO in-particular has chosen [Google Cloud Platform](https://cloud.google.com/) (GCP) as its cloud provider for hosting, infrastructure, and maintenance needs. Unless you are the EPO technical lead or a backend developer your use of the Google Cloud Console will be likely limited to checking logs and the various dashboards that have been created to facilitate development and deployment.
 
-- has three instances: `prod`, `integration`, and `dev`.  [[Deployment workflows for those environments|Deployment Workflows]]
+We have four Google Cloud projects:
+* Our `development` environment
+* Our `integration` environment
+* Our `production` environment
+* Our DNS project
 
-- infrastructure defined in [terraform](https://www.terraform.io/)
-
-- has docker containers to be used on build/deploy
+All of our domains are hosted and managed by either Cloud Domains in GCP or Squarespace.
 
 ### Canto
 
-[Canto](https://www.canto.com/) is a Digital Assets Management system (DAM) that our team uses to house an archive of all of the assets (photos, videos, 3D renderings, etc.) the Rubin project produces, and also as a distribution source for all of the media assets we include in our web products.  It has miriad tools for managing, editing, transforming, and sharing assets in the browser.  It features a number of [integrations](https://www.canto.com/integrations/) as well as [a robust API](https://api.canto.com/) and all of the assets are served over a cdn.
+[Canto](https://www.canto.com/) is a Digital Assets Management system (DAM) that our team uses to house an archive of all of the assets (photos, videos, 3D renderings, etc.) the Rubin project produces, and also as a distribution source for all of the media assets we include in our web products.  It has miriad tools for managing, editing, transforming, and sharing assets in the browser.  It features a number of [integrations](https://www.canto.com/integrations/) as well as [a robust API](https://api.canto.com/) and all of the assets are served over a CDN.
+
+We have contracted out NY Studio to develop [a Craft CMS plugin](https://github.com/lsst-epo/canto-dam-assets) that integrates Canto with Craft. The plugin allows content creators to select assets from Canto for embedding in press release, page, and other content intended for a public audience. Canto's webhooks allow for Craft to stay up-to-date with metadata changes after the assets have been added to Craft. 
 
 ### User Analytics
 
@@ -24,16 +28,4 @@ These are services we still rely upon but are in the process of shifting away fr
 
 ### Netlify
 
-[Netlify](https://www.netlify.com/) is a static site hosting platform with next.js and gatsby projects in mind.  It offers a bunch of wonderful tools for managing and deploying projects, as well as config files to assert even greater control over builds and such.  It has a very generous free tier and, before we set up GCP for similar types of development, it was absolutely indispensable.  This is still where all of iterations of the Formal Education Investigations that predate FY22 live, until they are ported to the content management system driven Investigations site.
-
-### DigitalOcean
-
-We use [DigitalOcean](https://www.digitalocean.com/) to host traditional sorts of projects that require a web server and database and the like.  We intend to migrate all of the products hosted on DigitalOcean  to the Google Cloud Platform by the end of FY22.
-
-### AWS
-
-We used [AWS](https://www.google.com/aclk?sa=l&ai=DChcSEwjr6JqJw6X0AhUaYoYKHU4nBpEYABABGgJ2dQ&ae=2&sig=AOD64_3F94tAu-usimY111nEO2HKDgw0KA&q&adurl&ved=2ahUKEwiAxpCJw6X0AhWvRDABHUVSA8EQ0Qx6BAgCEAE)) for website hosting prior to adopting DigitalOcean.  We still use an AWS bucket as an interim media server assets storage solution.  We intend to migrate all of the media assets hosted on AWS to Canto by the end of FY22.
-
-### Namecheap
-
-[Namecheap](https://www.namecheap.com/) handles domain purchases, DNS records, and some name servers stuff.  Mostly we've already shifted away from this service.  The only site in production that still relies upon it is Data2Dome.  We intend to migrate any remaining domains to GCP by the end of 2021.
+[Netlify](https://www.netlify.com/) is a static site hosting platform with next.js and gatsby projects in mind. Migrated content from Netlify to Craft CMS is a high priority for the EPO developer group.
