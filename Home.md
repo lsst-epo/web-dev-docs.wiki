@@ -1,10 +1,10 @@
 <img title="" src="assets/Colorized%20RGB%20-%20use%20over%20white-100.jpg" alt="LSST Logo" width="234" data-align="center" style="display: block; margin: 0 auto;">
 
-# Rubin EPO Web Development: A How To
+# Rubin EPO Web Development
 
 ## Introduction
 
-So, you're developing apps/websites for [Rubin's](https://www.lsst.org/) [Education and Public Outreach team (EPO)](https://www.lsst.org/about/epo). Yeay! This guide will touch on a number of subjects pertaining to developing new/existing products for EPO, as well as share some opinions and resources applicable to web development in general.
+This wiki touches on a number of subjects pertaining to developing new/existing web products for EPO, as well as share some opinions and resources applicable to web development in general.
 
 If you are rip-roaring to start building/working on something immediately, and you are a web developer equal parts awesome, confident, and curious, feel free to jump right into any repo in [EPO's Github Organization](https://github.com/lsst-epo/).  Each repo should contain a readme to get you going, but the readme may be making some base assumptions about what global dependencies are installed on your machine.  Checkout the links below (or navigate using the sidebar) and enjoy learning all about web development for the EPO team.  
 
