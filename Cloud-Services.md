@@ -28,4 +28,4 @@ These are services we still rely upon but are in the process of shifting away fr
 
 ### Netlify
 
-[Netlify](https://www.netlify.com/) is a static site hosting platform with next.js and gatsby projects in mind. Migrated content from Netlify to Craft CMS is a high priority for the EPO developer group.
+[Netlify](https://www.netlify.com/) is a static site hosting platform with next.js and gatsby projects in mind. Migrating content from Netlify to Craft CMS is a high priority for the EPO developer group.
