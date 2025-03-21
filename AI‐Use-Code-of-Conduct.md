@@ -30,6 +30,11 @@ That being said, the EPO developer group recognizes that there are use cases whe
 **Here are some examples of _unacceptable_ use of AI/LLM-assisted software development:**
 * Asking an AI/LLM to review code for you as part of a PR
 * Asking an AI/LLM to fix a bug or provide a bug fix for in-house code
-* Submitting any code for review that has been generated via AI/LLM, except for boilerplate code
+* Submitting any code for review/deployment that has been generated via AI/LLM, except for boilerplate code
   * For the purposes of this CoC, boilerplate can be defined as: function, class, and method signatures, stubbed comments, null or default return statements
-* ...
+* Asking an AI/LLM to write an analysis and design document, research findings, etc. when you are tasks with researching a topic
+* Using an AI/LLM to complete any task that falls in line with your job description aside from the `acceptable use` bullet points above
+
+In short, if you have doubts as to if you can use an AI/LLM to complete something for you the answer is likely "no", but ask Eric (technical lead) if you are in doubt.
+
+By being shown this page and acknowledging you have read and understand it you agree to this code of conduct. 
