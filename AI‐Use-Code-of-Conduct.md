@@ -34,6 +34,7 @@ That being said, the EPO developer group recognizes that there are use cases whe
   * For the purposes of this CoC, boilerplate can be defined as: function, class, and method signatures, stubbed comments, null or default return statements
 * Asking an AI/LLM to write an analysis and design document, research findings, etc. when you are tasks with researching a topic
 * Using an AI/LLM to complete any task that falls in line with your job description aside from the `acceptable use` bullet points above
+* Copying/pasting or including embargoed Rubin data, or data subject to data rights in an AI/LLM prompt
 
 ## In Summary
 
@@ -43,4 +44,4 @@ Consequences for failing to adhere to this code of conduct may include:
 * Loss of privileges
 * Disciplinary action potentially including employment termination
 
-By being shown this page and acknowledging you have read and understand it you agree to this code of conduct. 
+By being shown this page and acknowledging you have read and understand it you agree to abide by this code of conduct. 
