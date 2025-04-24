@@ -32,7 +32,7 @@ That being said, the EPO developer group recognizes that there are use cases whe
 * Asking an AI/LLM to fix a bug or provide a bug fix for in-house code
 * Submitting any code for review/deployment that has been generated via AI/LLM, except for boilerplate code
   * For the purposes of this CoC, boilerplate can be defined as: function, class, and method signatures, stubbed comments, null or default return statements
-* Asking an AI/LLM to write an analysis and design document, research findings, etc. when you are tasks with researching a topic
+* Asking an AI/LLM to write an analysis and design document, research findings, etc. when you are tasked with researching a topic
 * Using an AI/LLM to complete any task that falls in line with your job description aside from the `acceptable use` bullet points above
 * Copying/pasting or including embargoed Rubin data, or data subject to data rights in an AI/LLM prompt
 
