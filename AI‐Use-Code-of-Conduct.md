@@ -1,6 +1,6 @@
 # EPO AI-Use Code of Conduct
 
-`To-do: Flesh this out`
+This is a living document as the functionality of AI matures and grows.
 
 ## Why Have an AI-Use Code of Conduct?
 
