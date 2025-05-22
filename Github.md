@@ -8,7 +8,21 @@ There are other contractor-specific groups that will come and go as needed.
 
 ## CI/CD Workflow
 
-...
+For most of our application stack repos we follow the same deployment pattern:
+
+`[feature branch]` --> `[develop branch]` --> `[main branch]`
+
+That is to say when you create your feature branch base it off of `develop`, which usually contains the most up-to-date code including code staged for release.
+
+The `develop` branch corresponds to what's in the `development` environment, and the `main` branch corresponds to what's in the `integration` development, and tagged releases deploy to `production`.
+
+That is to say that merging a PR to the following branches triggers a deployment:
+
+`[feature branch]` --> `[develop branch]` == deploy to `development` environment
+
+`[develop branch]` --> `[main branch]` == deploy to `integration` environment
+
+You can monitor how the Github Actions (what powers deployment CI/CD) in the `Actions` tab of the repository. If the action finishes successfully (green icon) it's safe to assume your deployment was successful.
 
 ## Pull Requests
 
