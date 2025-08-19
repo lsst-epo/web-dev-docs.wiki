@@ -1,8 +1,8 @@
-# EPO AI-Use Code of Conduct
+# EPO AI-Use Guidelines
 
 This is a living document as the functionality of AI matures and grows.
 
-## Why Have an AI-Use Code of Conduct?
+## Why Have an AI-Use Guidelines?
 
 [This article summarizes it nicely (warning: adult language)](https://www.kushcreates.com/blogs/why-vibe-coding-makes-me-want-to-throw-up)
 
@@ -40,8 +40,8 @@ That being said, the EPO developer group recognizes that there are use cases whe
 
 In short, if you have doubts as to if you can use an AI/LLM to complete something for you the answer is likely "no", but ask Eric (technical lead) if you are in doubt.
 
-Consequences for failing to adhere to this code of conduct may include:
+Consequences for failing to adhere to these guidelines may include:
 * Loss of privileges
 * Disciplinary action potentially including employment termination
 
-By being shown this page and acknowledging you have read and understand it you agree to abide by this code of conduct. 
+By being shown this page and acknowledging you have read and understand it you agree to abide by these guidelines. 
