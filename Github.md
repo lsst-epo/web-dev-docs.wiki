@@ -57,6 +57,15 @@ git push --force-with-lease
 
 At that point, feel free to rebase-and-merge within Github.
 
+### Link PR to Issue
+In your PR, link your Issue(s) by referencing the Issue number in a comment, such as:
+
+```
+Resolves #123, 124, 125
+```
+
+This ties artifacts together and makes it easier for us to find related information when we use Github search.
+
 ## Feature Branch Management
 
 Follow the following workflow:
