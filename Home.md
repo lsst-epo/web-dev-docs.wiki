@@ -12,7 +12,7 @@ If you are rip-roaring to start building/working on something immediately, and y
 
 ## Quick Links
 
-### [AI-Use Guidelines](https://github.com/lsst-epo/web-dev-docs/wiki/AI%E2%80%90Use-Code-of-Conduct)
+### [AI-Use Guidelines](https://github.com/lsst-epo/web-dev-docs/wiki/AI%E2%80%90Use-Guidelines)
 
 The EPO developer group code of conduct.
 
