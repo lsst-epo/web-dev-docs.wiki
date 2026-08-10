@@ -4,41 +4,41 @@ This is a living document as the functionality of AI matures and grows.
 
 ## Why Have an AI-Use Guidelines?
 
-[This article summarizes it nicely (warning: adult language)](https://www.kushcreates.com/blogs/why-vibe-coding-makes-me-want-to-throw-up)
+`[Updated on August 10th, 2026]`
 
-We are at unprecedented moment in software development where it is possible to generate small snippets of code in a variety of programming languages, and at times entire files of either code scripts or software configurations, using LLMs like ChatGPT. Often times the solutions presented by LLMs are error-prone, inconsistent, and/or non-functional.
+LLMs/agentic IDEs continue to spread throughout workflows across organizations and disciplines. It is possible to develop web applications and websites and deploying them using agentic workflows. Often times the solutions presented by LLMs are error-prone, inconsistent, generically designed, ignore best practices, and address symptoms rather than underlying issues.
 
 Furthermore, reliance on an LLM for writing code for EPO's web products and services exposes EPO to the risk having no subject matter experts for the code being delivered to production. The creation of subject matter experts is a process that occurs naturally when a software developer spends time designing, iterating on, and deploying code to production. This process enables the developer to take ownership over the codebase for bug reports, production issues, and outages.
 
 The reliance on LLM-generated code also increases technical debt - that is, code that is not easily extendable or modifiable and lacking the appropriate amount of software development principles rigor in its design - as bespoke pieces of code are lumped together.
 
-In general, failures often occur at the juncture where software component meets software component or infrastructure, and even more so with LLM-generated code. Of particular note on this topic: It is currently impossible - without greatly exposing ourselves to bad actors - to ask an LLM to review architecture when asking it to create a piece of code or fix a bug at the intersection of infrastructure and code _and so this must never be done by anyone on the EPO team._
 
 ## Acceptable Use Cases for AI in EPO Software Development
 
-That being said, the EPO developer group recognizes that there are use cases where an LLM-assisted discovery research or debugging can prove fruitful. This page is a treatise on how the EPO developer group agrees to use or not use LLMs depending on the use case.
+That being said, we cannot ignore the fact that LLMs provide immense utility in some aspects of software design, legacy code maintenance, bug troubleshooting, and general guidance. As such, the following AI-use is suggested, but not required:
 
-**Here are some examples of acceptable use of AI/LLM-assisted software development:**
-* Determining if something is technically possible
-* Expediting discovery and research into compatibility, feasibility, and assessing if a dependency will have long-term support
-* Asking for starting points for assessing a bug for third-party software/dependencies
-* Asking for clarification on a programming language or dependency package
-* Writing boilerplate tests - as long as you verify that the provided tests are useful and effective
-* Asking for advice on how to get out of a Git rebase or merge bind (take notes so it doesn't happen again, or at least for _awhile_)
-* ...
+For bugs:
+1. Spend half approximately half the point estimate troubleshooting the issue on your own, documenting your findings. During this time feel free to use any LLM you are comfortable with in asking questions and receiving guidance without asking the LLM to parse the suspected problematic code.
+2. If you are still unsure of next steps then you may start to ask the LLM to parse the suspected problematic code or the codebase, asking very pointed questions regarding the expected vs. actual behavior
+3. You are likely to receive a large amount of suggested fixes, focus on the primary bug fix first and attempt the fixes suggested **with you writing the code, not the agent**
+4. If you land on a fix a then commit and push this commit to your bug fix branch
+5. Discuss implementing any other fixes or updates the LLM suggested with the technical lead
+6. Apply the label `r.a.h`, "received agentic help`, we can use this to track how often we as a team need to rely on an LLM to complete our work. Please be honest in your use of this tag, it will guide future team governance and processes.
 
-**Here are some examples of _unacceptable_ use of AI/LLM-assisted software development:**
-* Asking an AI/LLM to review code for you as part of a PR when you are added as a reviewer
-* Asking an AI/LLM to fix a bug or provide a bug fix for in-house code
-* Submitting any code for review/deployment that has been generated via AI/LLM, except for boilerplate code
-  * For the purposes of this CoC, boilerplate can be defined as: function, class, and method signatures, stubbed comments, null or default return statements
-* Asking an AI/LLM to write an analysis and design document, research findings, etc. when you are tasked with researching a topic
-* Using an AI/LLM to complete any task that falls in line with your job description aside from the `acceptable use` bullet points above
-* Copying/pasting or including embargoed Rubin data, or data subject to data rights in an AI/LLM prompt
+For the development of new features:
+1. LLMs can useful in the A&D phase by asking questions around best practices, sound software design, and dependency/framework version compatibility. Questions such as: "Is XYZ an antipattern for React/Next.js?" or "Does XYZ caching belong in Next.js, the API backend, or the cloud load balancer level?" or "Does this React hook/context provider/modularity make sense here?", etc. can lead to more maintainable and extensible code.
+2. During proof-of-concepting/active development you will often encounter unforeseen issues, an LLM can help unblock you and help you gain a deeper understanding of our frameworks and dependencies. Questions such as: "Why is Next.js's app router behaving in XYZ way?" or "The styling in my CSS module isn't making it to the DOM, what are some reasons for this?" or "I'm seeing this React/Next.js error in the browser in dev mode, what are some common reasons for seeing this error?".
+3. Reminder to never let an LLM write your code, continue active development until the feature is complete and ready for review.
+4. As a reviewer, do not use an LLM to review the code - always put your eyes on the code and ensure you understand it.
+
+For legacy code maintenance and porting:
+
+This is being actively explored as a use case for the developer group and more information on governance will come at a later date. Porting legacy code is a time-consuming and arduous process that could be optimized through LLM use, but it is unclear how effective any of the major LLMs would be at porting legacy code in such a way that follows our existing programming patterns, utilizes and extends our component and widget libraries, and delivers consistent functionality. It's possible that the developer group may use an LLM to get "most of the way there" on a legacy port and then complete the legacy port ourselves.  
+
 
 ## In Summary
 
-In short, if you have doubts as to if you can use an AI/LLM to complete something for you the answer is likely "no", but ask Eric (technical lead) if you are in doubt.
+In short, if you have doubts as to if you can use an AI/LLM to complete something for you ask Eric (technical lead).
 
 Consequences for failing to adhere to these guidelines may include:
 * Loss of privileges
