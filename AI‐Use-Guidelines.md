@@ -28,8 +28,8 @@ For bugs:
 For the development of new features:
 1. LLMs can useful in the A&D phase by asking questions around best practices, sound software design, and dependency/framework version compatibility. Questions such as: "Is XYZ an antipattern for React/Next.js?" or "Does XYZ caching belong in Next.js, the API backend, or the cloud load balancer level?" or "Does this React hook/context provider/modularity make sense here?", etc. can lead to more maintainable and extensible code.
 2. During proof-of-concepting/active development you will often encounter unforeseen issues, an LLM can help unblock you and help you gain a deeper understanding of our frameworks and dependencies. Questions such as: "Why is Next.js's app router behaving in XYZ way?" or "The styling in my CSS module isn't making it to the DOM, what are some reasons for this?" or "I'm seeing this React/Next.js error in the browser in dev mode, what are some common reasons for seeing this error?".
-3. Reminder to never let an LLM write your code, continue active development until the feature is complete and ready for review.
-4. As a reviewer, do not use an LLM to review the code - always put your eyes on the code and ensure you understand it.
+3. Reminder to never let an LLM write your code, continue active development until the feature is complete and ready for review. If you'd like, before creating the PR you can ask the LLM to review your code to catch potential issues beforehand, but **this is no replacement for performing you own testing and manual verification that the code fix or feature update works as expected and that there are no regressions.**
+4. As a reviewer, do not use an LLM to review the code - always put your eyes on the code and ensure you understand it. 
 
 For legacy code maintenance and porting:
 
