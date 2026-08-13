@@ -23,7 +23,7 @@ For bugs:
 3. You are likely to receive a large amount of suggested fixes, focus on the primary bug fix first and attempt the fixes suggested **with you writing the code, not the agent**
 4. If you land on a fix a then commit and push this commit to your bug fix branch
 5. Discuss implementing any other fixes or updates the LLM suggested with the technical lead
-6. Apply the label `r.a.h`, "received agentic help`, we can use this to track how often we as a team need to rely on an LLM to complete our work. Please be honest in your use of this tag, it will guide future team governance and processes.
+6. Apply the label `rah`, "received agentic help`, we can use this to track how often we as a team need to rely on an LLM to complete our work. Please be honest in your use of this tag, it will guide future team governance and processes.
 
 For the development of new features:
 1. LLMs can useful in the A&D phase by asking questions around best practices, sound software design, and dependency/framework version compatibility. Questions such as: "Is XYZ an antipattern for React/Next.js?" or "Does XYZ caching belong in Next.js, the API backend, or the cloud load balancer level?" or "Does this React hook/context provider/modularity make sense here?", etc. can lead to more maintainable and extensible code.
