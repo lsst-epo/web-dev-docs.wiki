@@ -51,6 +51,15 @@ Do not fall into this way of thinking: _"bUt An LlM/aGeNt OrChEsTrAtIon cAn dO t
 
 The phrase "productivity multiplier" gets tossed around a lot these days in discussions about using AI to assist in software development. It certainly can be. We want to ensure that we do not churn out features faster than we can maintain them. Delivering X amount more features a month means nothing if we can't effectively troubleshoot an outage when it occurs (looking at you Microsoft). We also don't want to outpace our ideas. Why rush out a feature if it's not fully flesh out? We don't want to rush things out just because we can. That being said, within the acceptable use of these guidelines **do not sit idly by, and use an LLM to unblock you if you have to.**
 
+## These guidelines are constantly evolving
+The AI/LLM landscape is constantly evolving and so too must these guidelines. Ultimately, the discretion to change acceptable usage lies primarily with the technical lead, but also the CTO. 
+
+If you would like to request changes to it you may do so:
+
+1. Inform the technical lead of your desire to see a change to the AI-use guideliness
+2. Trust that the technical lead will take it into consideration
+3. The technical lead will let you know if your requested change will be implemented
+
 ## In Summary
 
 In short, if you have doubts as to if you can use an AI/LLM to complete something for you ask Eric (technical lead).
