@@ -47,7 +47,7 @@ That being said, we have identified use-cases where it is desirable to use an LL
 
 But what if you asked an LLM a question and it gave you a code example that works? Don't just copy-and-paste it into your codebase, and do not "trick" the LLM into doing this for you. Do not proceed until you understand the code and if possible put the code "in your own words". 
 
-Do not fall into this way of thinking: _"bUt An LlM/aGeNt OrChEsTrAtIon cAn dO tHiS iF wE tRaIn it to!"_ Cool. Tell me more about why you feel an AI/LLM can do your job.
+Do not fall into this way of thinking: _"bUt An LlM/aGeNt OrChEsTrAtIon cAn dO tHiS iF wE tRaIn it to!"_ Cool. Aside from the acceptable use cases outlined above, tell me more about why you feel an AI/LLM can do your job.
 
 The phrase "productivity multiplier" gets tossed around a lot these days in discussions about using AI to assist in software development. It certainly can be. We want to ensure that we do not churn out features faster than we can maintain them. Delivering X amount more features a month means nothing if we can't effectively troubleshoot an outage when it occurs (looking at you Microsoft). We also don't want to outpace our ideas. Why rush out a feature if it's not fully flesh out? We don't want to rush things out just because we can. That being said, within the acceptable use of these guidelines **do not sit idly by, and use an LLM to unblock you if you have to.**
 
