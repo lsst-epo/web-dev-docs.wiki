@@ -56,7 +56,7 @@ The AI/LLM landscape is constantly evolving and so too must these guidelines. Ul
 
 If you would like to request changes to it you may do so:
 
-1. Inform the technical lead of your desire to see a change to the AI-use guideliness
+1. Inform the technical lead of your desire to see a change to the AI-use guidelines
 2. Trust that the technical lead will take it into consideration
 3. The technical lead will let you know if your requested change will be implemented
 
