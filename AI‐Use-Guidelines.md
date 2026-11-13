@@ -13,7 +13,8 @@ Furthermore, reliance on an LLM for writing code for EPO's web products and serv
 The reliance on LLM-generated code also increases technical debt - that is, code that is not easily extendable or modifiable and lacking the appropriate amount of software development principles rigor in its design - as bespoke pieces of code are lumped together. By many estimates, LLMs are capable of junior software engineer-level code quality and design, and the output should be treated with the same level of scrutiny. As such, it would be unwise to offload the bulk of our development efforts to an LLM. We should then not think of AI-use within our team as: "can an LLM do this for me?" Because the answer will most likely be: possibly, but what is lost by doing so? 
 
 1. Code quality, and with it our ability to efficiently maintain our codebases, fix bugs quickly, and ensure new features do not break existing ones.
-2. Lost opportunities at innovation, as LLMs do not excel at deriving novel ideas and rather thrive with consistent oversight and direction. 3. And to be frank, and perhaps the most crucial: Job satisfaction. We all know why we're here, and it's because we choose to be here, we like what we do and why we do it, as long as _we_ are trusted to do it to the best of _our_ ability.
+2. Lost opportunities at innovation, as LLMs do not excel at deriving novel ideas and rather thrive with consistent oversight and direction. 
+3. And to be frank, and perhaps the most crucial: Job satisfaction. We all know why we're here, and it's because we choose to be here, we like what we do and why we do it, as long as _we_ are trusted to do it to the best of _our_ ability.
 
 ## Acceptable Use Cases for AI in EPO Software Development
 
@@ -43,7 +44,7 @@ That being said, we have identified use-cases where it is desirable to use an LL
 
 But what if you asked an LLM a question and it gave you a code example that works? Don't just copy-and-paste it into your codebase, and do not "trick" the LLM into doing this for you. Do not proceed until you understand the code and if possible put the code "in your own words". 
 
-You may think to yourself: "bUt An LlM/aGeNt OrChEsTrAtIon cAn dO tHiS iF wE tRaIn it to!" Cool. Go ahead and create it and then quickly resign from your position because if an LLM can do what you can do better than you then you have no business being on this team.
+You may think to yourself: _"bUt An LlM/aGeNt OrChEsTrAtIon cAn dO tHiS iF wE tRaIn it to!"_ Cool. Go ahead and create it and then quickly resign from your position because if an LLM can do what you can do better than you then you have no business being on this team.
 
 ## In Summary
 
