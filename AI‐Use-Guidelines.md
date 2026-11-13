@@ -29,9 +29,12 @@ That being said, we cannot ignore the fact that LLMs provide immense utility in 
 6. Apply the label `rah`, "received agentic help`, we can use this to track how often we as a team need to rely on an LLM to complete our work. Please be honest in your use of this tag, it will guide future team governance and processes.
 
 ### For the development of new features
-1. LLMs can useful in the A&D phase by asking questions around best practices, sound software design, and dependency/framework version compatibility. Questions such as: "Is XYZ an antipattern for React/Next.js?" or "Does XYZ caching belong in Next.js, the API backend, or the cloud load balancer level?" or "Does this React hook/context provider/modularity make sense here?", etc. can lead to more maintainable and extensible code.
+1. LLMs can useful in the A&D phase by asking questions around best practices, sound software design, and dependency/framework version compatibility. Questions such as: "Is XYZ an antipattern for React/Next.js?" or "Does XYZ caching belong in Next.js, the API backend, or the cloud load balancer level?" or "Does this React hook/context provider/modularity make sense here?", etc. can lead to more maintainable and extensible code, but never use an LLM to write your A&D
 2. During proof-of-concepting/active development you will often encounter unforeseen issues, an LLM can help unblock you and help you gain a deeper understanding of our frameworks and dependencies. Questions such as: "Why is Next.js's app router behaving in XYZ way?" or "The styling in my CSS module isn't making it to the DOM, what are some reasons for this?" or "I'm seeing this React/Next.js error in the browser in dev mode, what are some common reasons for seeing this error?".
-3. Before creating your PR, it's okay to ask an LLM to review your code, as long as you isolate the review scope to the affected files, services, and components. As a reviewer, do not use an LLM to review the code - always put your eyes on the code and ensure you understand it. 
+3. Before creating your PR, it's okay to ask an LLM to review your code, as long as you isolate the review scope to the affected files, services, and components. As a reviewer, do not use an LLM to review the code - always put your eyes on the code and ensure you understand it.
+
+### For documentation
+As mentioned above, **never** use an LLM to write your A&D, or to review another devs A&D. You may use an LLM to write documentation for the broader team, but do not use it to write a `README.md` in our application codebases.
 
 ### When is it okay for an LLM to write code?
 **As a rule unless you hear otherwise with explicit permission: never let an LLM write your code, continue active development until the feature is complete and ready for review**
