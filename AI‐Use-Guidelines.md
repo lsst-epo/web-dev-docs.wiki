@@ -44,7 +44,7 @@ That being said, we have identified use-cases where it is desirable to use an LL
 
 But what if you asked an LLM a question and it gave you a code example that works? Don't just copy-and-paste it into your codebase, and do not "trick" the LLM into doing this for you. Do not proceed until you understand the code and if possible put the code "in your own words". 
 
-You may think to yourself: _"bUt An LlM/aGeNt OrChEsTrAtIon cAn dO tHiS iF wE tRaIn it to!"_ Cool. Go ahead and create it and then quickly resign from your position because if an LLM can do what you can do better than you then you have no business being on this team.
+Do not fall into this way of thinking: _"bUt An LlM/aGeNt OrChEsTrAtIon cAn dO tHiS iF wE tRaIn it to!"_ Cool. Go ahead and create it and then quickly resign from your position because if an LLM can do what you can do better than you then you have no business being on this team.
 
 ## In Summary
 
